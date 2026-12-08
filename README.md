@@ -3,7 +3,8 @@
 Self-supervised **Masked Autoencoder with Vision Mamba (Vim / SatMamba)** in PyTorch for remote sensing representation learning and land-cover classification on the **EuroSAT RGB** dataset — designed as the State Space Model (SSM) counterpart to [`anmol1140w/mae-remote-sensing`](https://github.com/anmol1140w/mae-remote-sensing).
 
 - **Hugging Face Model & Weights:** [`ANMOL1140W/vim-remote-sensing`](https://huggingface.co/ANMOL1140W/vim-remote-sensing)
-- **Interactive Demo App:** [`demo/app.py`](demo/app.py) (Streamlit UI; auto-downloads weights from Hugging Face if not present locally)
+- **Hugging Face Live Demo Space:** [`ANMOL1140W/vim-remote-sensing`](https://huggingface.co/spaces/ANMOL1140W/vim-remote-sensing)
+- **Local Streamlit Demo App:** [`demo/app.py`](demo/app.py) (Streamlit UI; auto-downloads weights from Hugging Face if not present locally)
 
 ---
 
