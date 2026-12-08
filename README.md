@@ -134,6 +134,51 @@ python inference.py \
 
 ---
 
+## Results (EuroSAT RGB, RunPod RTX 3070)
+
+Trained for **100 pre-training epochs** (`batch_size=128`, `scan_mode=cross_scan`) followed by **50 fine-tuning epochs** (`batch_size=64`) and evaluated on the stratified held-out **2,700-image test split**:
+
+| Stage | Metric | Start | Best | Final |
+| --- | --- | --- | --- | --- |
+| Pre-training (`100` epochs) | Val Loss | `2.3006` (ep 1) | **`0.4067`** (ep 98) | `0.4072` |
+| Fine-tuning (`50` epochs) | Val Accuracy | `84.67%` (ep 1) | **`98.22%`** (ep 48) | `98.15%` |
+| Fine-tuning (`50` epochs) | Val Loss | `0.4279` (ep 1) | **`0.0736`** (ep 37) | `0.0840` |
+| Fine-tuning (`50` epochs) | Val Macro F1 | `0.8361` (ep 1) | **`0.9818`** (ep 48) | `0.9810` |
+| **Test Split (`2,700` images)** | **Accuracy / P / R / F1** | — | **`97.56%`** (`0.9751` / `0.9748` / **`0.9749`**) | — |
+
+### Comparison vs. `mae-remote-sensing` (ViT-MAE Baseline)
+
+| Metric | `mae-remote-sensing` (ViT-MAE) | `vim-remote-sensing` (Vim-MAE `cross_scan`) |
+| --- | --- | --- |
+| Total / Encoder Params | `1.46M` / `1.23M` | `5.27M` / `4.57M` |
+| Complexity | $O(N^2)$ Self-Attention | $O(N)$ 4-Way Selective SSM |
+| Fine-tune Start Val Acc (Ep 1) | `64.78%` | **`84.67%`** |
+| **Best Fine-tune Val Accuracy** | `95.04%` (Ep 36) | **`98.22%` (Ep 48, +3.18 pts)** |
+| Best Fine-tune Val Loss | `0.2034` | **`0.0736`** |
+| Test Accuracy / Macro F1 | — | **`97.56%` / `0.9749`** |
+
+*(Note: `mae-remote-sensing` used ImageNet normalization and unstratified `random_split` without flip augmentations, whereas `vim-remote-sensing` uses EuroSAT RGB normalization, stratified 80/10/10 splits, and H/V flip augmentations.)*
+
+### Pre-training & Fine-tuning Curves
+
+![Pre-training Loss](outputs/vim_mae_eurosat_v1/visualizations/pretrain_loss.png)
+
+![Fine-tuning Curves](outputs/vim_mae_eurosat_v1/visualizations/finetune_curves.png)
+
+### Masked Patch Reconstruction (Epoch 90)
+
+![Reconstruction Epoch 90](outputs/vim_mae_eurosat_v1/pretrain/vis_epoch_90.png)
+
+### Test Confusion Matrix & t-SNE Embeddings
+
+![Confusion Matrix](outputs/vim_mae_eurosat_v1/visualizations/confusion_matrix.png)
+
+![t-SNE Embeddings](outputs/vim_mae_eurosat_v1/visualizations/tsne.png)
+
+Training logs are saved in [pretrain/train.log](outputs/vim_mae_eurosat_v1/pretrain/train.log) and [finetune/train.log](outputs/vim_mae_eurosat_v1/finetune/train.log).
+
+---
+
 ## Testing
 
 ```bash

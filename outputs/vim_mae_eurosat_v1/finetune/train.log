@@ -1,0 +1,100 @@
+2026-12-08 13:10:13,110 - VimMAE - INFO - Epoch 1/50 (device=cuda)
+2026-12-08 13:11:41,400 - VimMAE - INFO - Finetune Val Loss: 0.4279, Val Acc: 0.8467, F1: 0.8361
+2026-12-08 13:11:41,633 - VimMAE - INFO - Epoch 2/50 (device=cuda)
+2026-12-08 13:13:08,863 - VimMAE - INFO - Finetune Val Loss: 0.3424, Val Acc: 0.8811, F1: 0.8776
+2026-12-08 13:13:09,083 - VimMAE - INFO - Epoch 3/50 (device=cuda)
+2026-12-08 13:14:34,688 - VimMAE - INFO - Finetune Val Loss: 0.2823, Val Acc: 0.9033, F1: 0.9003
+2026-12-08 13:14:34,874 - VimMAE - INFO - Epoch 4/50 (device=cuda)
+2026-12-08 13:16:00,427 - VimMAE - INFO - Finetune Val Loss: 0.2055, Val Acc: 0.9267, F1: 0.9239
+2026-12-08 13:16:00,633 - VimMAE - INFO - Epoch 5/50 (device=cuda)
+2026-12-08 13:17:26,205 - VimMAE - INFO - Finetune Val Loss: 0.2033, Val Acc: 0.9322, F1: 0.9300
+2026-12-08 13:17:26,402 - VimMAE - INFO - Epoch 6/50 (device=cuda)
+2026-12-08 13:18:55,342 - VimMAE - INFO - Finetune Val Loss: 0.1738, Val Acc: 0.9393, F1: 0.9365
+2026-12-08 13:18:55,550 - VimMAE - INFO - Epoch 7/50 (device=cuda)
+2026-12-08 13:20:30,842 - VimMAE - INFO - Finetune Val Loss: 0.1437, Val Acc: 0.9515, F1: 0.9498
+2026-12-08 13:20:31,028 - VimMAE - INFO - Epoch 8/50 (device=cuda)
+2026-12-08 13:22:04,571 - VimMAE - INFO - Finetune Val Loss: 0.1353, Val Acc: 0.9563, F1: 0.9553
+2026-12-08 13:22:04,758 - VimMAE - INFO - Epoch 9/50 (device=cuda)
+2026-12-08 13:23:36,539 - VimMAE - INFO - Finetune Val Loss: 0.2012, Val Acc: 0.9315, F1: 0.9310
+2026-12-08 13:23:36,643 - VimMAE - INFO - Epoch 10/50 (device=cuda)
+2026-12-08 13:25:07,340 - VimMAE - INFO - Finetune Val Loss: 0.0985, Val Acc: 0.9652, F1: 0.9642
+2026-12-08 13:25:07,536 - VimMAE - INFO - Epoch 11/50 (device=cuda)
+2026-12-08 13:26:36,487 - VimMAE - INFO - Finetune Val Loss: 0.1310, Val Acc: 0.9593, F1: 0.9589
+2026-12-08 13:26:36,582 - VimMAE - INFO - Epoch 12/50 (device=cuda)
+2026-12-08 13:28:04,669 - VimMAE - INFO - Finetune Val Loss: 0.1153, Val Acc: 0.9607, F1: 0.9592
+2026-12-08 13:28:04,760 - VimMAE - INFO - Epoch 13/50 (device=cuda)
+2026-12-08 13:29:31,844 - VimMAE - INFO - Finetune Val Loss: 0.1252, Val Acc: 0.9556, F1: 0.9547
+2026-12-08 13:29:31,936 - VimMAE - INFO - Epoch 14/50 (device=cuda)
+2026-12-08 13:30:59,172 - VimMAE - INFO - Finetune Val Loss: 0.1324, Val Acc: 0.9519, F1: 0.9511
+2026-12-08 13:30:59,272 - VimMAE - INFO - Epoch 15/50 (device=cuda)
+2026-12-08 13:32:25,248 - VimMAE - INFO - Finetune Val Loss: 0.1302, Val Acc: 0.9570, F1: 0.9560
+2026-12-08 13:32:25,350 - VimMAE - INFO - Epoch 16/50 (device=cuda)
+2026-12-08 13:33:51,087 - VimMAE - INFO - Finetune Val Loss: 0.1121, Val Acc: 0.9648, F1: 0.9640
+2026-12-08 13:33:51,207 - VimMAE - INFO - Epoch 17/50 (device=cuda)
+2026-12-08 13:35:16,761 - VimMAE - INFO - Finetune Val Loss: 0.1142, Val Acc: 0.9648, F1: 0.9640
+2026-12-08 13:35:16,876 - VimMAE - INFO - Epoch 18/50 (device=cuda)
+2026-12-08 13:36:49,083 - VimMAE - INFO - Finetune Val Loss: 0.1019, Val Acc: 0.9681, F1: 0.9671
+2026-12-08 13:36:49,275 - VimMAE - INFO - Epoch 19/50 (device=cuda)
+2026-12-08 13:38:24,686 - VimMAE - INFO - Finetune Val Loss: 0.0931, Val Acc: 0.9681, F1: 0.9679
+2026-12-08 13:38:24,925 - VimMAE - INFO - Epoch 20/50 (device=cuda)
+2026-12-08 13:39:58,035 - VimMAE - INFO - Finetune Val Loss: 0.0861, Val Acc: 0.9715, F1: 0.9709
+2026-12-08 13:39:58,260 - VimMAE - INFO - Epoch 21/50 (device=cuda)
+2026-12-08 13:41:29,467 - VimMAE - INFO - Finetune Val Loss: 0.1054, Val Acc: 0.9659, F1: 0.9649
+2026-12-08 13:41:29,666 - VimMAE - INFO - Epoch 22/50 (device=cuda)
+2026-12-08 13:42:59,918 - VimMAE - INFO - Finetune Val Loss: 0.1223, Val Acc: 0.9615, F1: 0.9606
+2026-12-08 13:43:00,036 - VimMAE - INFO - Epoch 23/50 (device=cuda)
+2026-12-08 13:44:29,373 - VimMAE - INFO - Finetune Val Loss: 0.1036, Val Acc: 0.9630, F1: 0.9622
+2026-12-08 13:44:29,475 - VimMAE - INFO - Epoch 24/50 (device=cuda)
+2026-12-08 13:45:57,234 - VimMAE - INFO - Finetune Val Loss: 0.0813, Val Acc: 0.9722, F1: 0.9712
+2026-12-08 13:45:57,425 - VimMAE - INFO - Epoch 25/50 (device=cuda)
+2026-12-08 13:47:24,051 - VimMAE - INFO - Finetune Val Loss: 0.1040, Val Acc: 0.9696, F1: 0.9692
+2026-12-08 13:47:24,145 - VimMAE - INFO - Epoch 26/50 (device=cuda)
+2026-12-08 13:48:49,925 - VimMAE - INFO - Finetune Val Loss: 0.0963, Val Acc: 0.9693, F1: 0.9687
+2026-12-08 13:48:50,429 - VimMAE - INFO - Epoch 27/50 (device=cuda)
+2026-12-08 13:50:15,669 - VimMAE - INFO - Finetune Val Loss: 0.0928, Val Acc: 0.9693, F1: 0.9687
+2026-12-08 13:50:16,278 - VimMAE - INFO - Epoch 28/50 (device=cuda)
+2026-12-08 13:51:41,210 - VimMAE - INFO - Finetune Val Loss: 0.0888, Val Acc: 0.9752, F1: 0.9749
+2026-12-08 13:51:41,396 - VimMAE - INFO - Epoch 29/50 (device=cuda)
+2026-12-08 13:53:06,274 - VimMAE - INFO - Finetune Val Loss: 0.0942, Val Acc: 0.9756, F1: 0.9747
+2026-12-08 13:53:06,453 - VimMAE - INFO - Epoch 30/50 (device=cuda)
+2026-12-08 13:54:39,248 - VimMAE - INFO - Finetune Val Loss: 0.0819, Val Acc: 0.9789, F1: 0.9785
+2026-12-08 13:54:39,434 - VimMAE - INFO - Epoch 31/50 (device=cuda)
+2026-12-08 13:56:13,715 - VimMAE - INFO - Finetune Val Loss: 0.0852, Val Acc: 0.9763, F1: 0.9755
+2026-12-08 13:56:13,808 - VimMAE - INFO - Epoch 32/50 (device=cuda)
+2026-12-08 13:57:45,920 - VimMAE - INFO - Finetune Val Loss: 0.1026, Val Acc: 0.9685, F1: 0.9674
+2026-12-08 13:57:46,010 - VimMAE - INFO - Epoch 33/50 (device=cuda)
+2026-12-08 13:59:16,690 - VimMAE - INFO - Finetune Val Loss: 0.0878, Val Acc: 0.9778, F1: 0.9771
+2026-12-08 13:59:16,778 - VimMAE - INFO - Epoch 34/50 (device=cuda)
+2026-12-08 14:00:46,451 - VimMAE - INFO - Finetune Val Loss: 0.0763, Val Acc: 0.9789, F1: 0.9779
+2026-12-08 14:00:46,651 - VimMAE - INFO - Epoch 35/50 (device=cuda)
+2026-12-08 14:02:15,350 - VimMAE - INFO - Finetune Val Loss: 0.0789, Val Acc: 0.9793, F1: 0.9785
+2026-12-08 14:02:15,527 - VimMAE - INFO - Epoch 36/50 (device=cuda)
+2026-12-08 14:03:43,253 - VimMAE - INFO - Finetune Val Loss: 0.0845, Val Acc: 0.9770, F1: 0.9764
+2026-12-08 14:03:43,357 - VimMAE - INFO - Epoch 37/50 (device=cuda)
+2026-12-08 14:05:10,291 - VimMAE - INFO - Finetune Val Loss: 0.0736, Val Acc: 0.9793, F1: 0.9786
+2026-12-08 14:05:10,493 - VimMAE - INFO - Epoch 38/50 (device=cuda)
+2026-12-08 14:06:36,477 - VimMAE - INFO - Finetune Val Loss: 0.0766, Val Acc: 0.9819, F1: 0.9812
+2026-12-08 14:06:36,665 - VimMAE - INFO - Epoch 39/50 (device=cuda)
+2026-12-08 14:08:02,541 - VimMAE - INFO - Finetune Val Loss: 0.0833, Val Acc: 0.9800, F1: 0.9797
+2026-12-08 14:08:02,645 - VimMAE - INFO - Epoch 40/50 (device=cuda)
+2026-12-08 14:09:27,586 - VimMAE - INFO - Finetune Val Loss: 0.0780, Val Acc: 0.9804, F1: 0.9798
+2026-12-08 14:09:27,681 - VimMAE - INFO - Epoch 41/50 (device=cuda)
+2026-12-08 14:10:54,181 - VimMAE - INFO - Finetune Val Loss: 0.0882, Val Acc: 0.9800, F1: 0.9794
+2026-12-08 14:10:54,288 - VimMAE - INFO - Epoch 42/50 (device=cuda)
+2026-12-08 14:12:28,568 - VimMAE - INFO - Finetune Val Loss: 0.0821, Val Acc: 0.9807, F1: 0.9801
+2026-12-08 14:12:28,675 - VimMAE - INFO - Epoch 43/50 (device=cuda)
+2026-12-08 14:14:02,597 - VimMAE - INFO - Finetune Val Loss: 0.0845, Val Acc: 0.9796, F1: 0.9789
+2026-12-08 14:14:02,689 - VimMAE - INFO - Epoch 44/50 (device=cuda)
+2026-12-08 14:15:35,002 - VimMAE - INFO - Finetune Val Loss: 0.0855, Val Acc: 0.9815, F1: 0.9810
+2026-12-08 14:15:35,098 - VimMAE - INFO - Epoch 45/50 (device=cuda)
+2026-12-08 14:17:05,612 - VimMAE - INFO - Finetune Val Loss: 0.0840, Val Acc: 0.9815, F1: 0.9809
+2026-12-08 14:17:05,704 - VimMAE - INFO - Epoch 46/50 (device=cuda)
+2026-12-08 14:18:34,801 - VimMAE - INFO - Finetune Val Loss: 0.0838, Val Acc: 0.9815, F1: 0.9809
+2026-12-08 14:18:34,888 - VimMAE - INFO - Epoch 47/50 (device=cuda)
+2026-12-08 14:20:02,790 - VimMAE - INFO - Finetune Val Loss: 0.0832, Val Acc: 0.9811, F1: 0.9806
+2026-12-08 14:20:03,398 - VimMAE - INFO - Epoch 48/50 (device=cuda)
+2026-12-08 14:21:30,555 - VimMAE - INFO - Finetune Val Loss: 0.0827, Val Acc: 0.9822, F1: 0.9818
+2026-12-08 14:21:31,155 - VimMAE - INFO - Epoch 49/50 (device=cuda)
+2026-12-08 14:22:57,746 - VimMAE - INFO - Finetune Val Loss: 0.0837, Val Acc: 0.9819, F1: 0.9814
+2026-12-08 14:22:57,876 - VimMAE - INFO - Epoch 50/50 (device=cuda)
+2026-12-08 14:24:24,704 - VimMAE - INFO - Finetune Val Loss: 0.0840, Val Acc: 0.9815, F1: 0.9810

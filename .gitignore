@@ -36,5 +36,6 @@ datasets/*.zip
 outputs/**/*.pt
 outputs/**/*.pth
 outputs/**/*.log
+!outputs/**/train.log
 outputs/**/tensorboard/
 .pytest_cache/

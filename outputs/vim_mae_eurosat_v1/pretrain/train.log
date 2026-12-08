@@ -1,0 +1,200 @@
+2026-12-08 11:37:21,598 - VimMAE - INFO - Epoch 1/100 (device=cuda)
+2026-12-08 11:38:16,690 - VimMAE - INFO - Pretrain Val Loss: 2.3006
+2026-12-08 11:38:16,959 - VimMAE - INFO - Epoch 2/100 (device=cuda)
+2026-12-08 11:39:10,463 - VimMAE - INFO - Pretrain Val Loss: 1.3259
+2026-12-08 11:39:10,733 - VimMAE - INFO - Epoch 3/100 (device=cuda)
+2026-12-08 11:40:04,190 - VimMAE - INFO - Pretrain Val Loss: 0.9074
+2026-12-08 11:40:04,456 - VimMAE - INFO - Epoch 4/100 (device=cuda)
+2026-12-08 11:40:57,947 - VimMAE - INFO - Pretrain Val Loss: 0.6181
+2026-12-08 11:40:58,246 - VimMAE - INFO - Epoch 5/100 (device=cuda)
+2026-12-08 11:41:51,920 - VimMAE - INFO - Pretrain Val Loss: 0.5915
+2026-12-08 11:41:52,222 - VimMAE - INFO - Epoch 6/100 (device=cuda)
+2026-12-08 11:42:45,731 - VimMAE - INFO - Pretrain Val Loss: 0.5797
+2026-12-08 11:42:46,042 - VimMAE - INFO - Epoch 7/100 (device=cuda)
+2026-12-08 11:43:39,459 - VimMAE - INFO - Pretrain Val Loss: 0.5692
+2026-12-08 11:43:39,759 - VimMAE - INFO - Epoch 8/100 (device=cuda)
+2026-12-08 11:44:33,329 - VimMAE - INFO - Pretrain Val Loss: 0.5510
+2026-12-08 11:44:33,623 - VimMAE - INFO - Epoch 9/100 (device=cuda)
+2026-12-08 11:45:27,319 - VimMAE - INFO - Pretrain Val Loss: 0.5319
+2026-12-08 11:45:27,570 - VimMAE - INFO - Epoch 10/100 (device=cuda)
+2026-12-08 11:46:21,001 - VimMAE - INFO - Pretrain Val Loss: 0.5222
+2026-12-08 11:46:21,250 - VimMAE - INFO - Epoch 11/100 (device=cuda)
+2026-12-08 11:47:15,033 - VimMAE - INFO - Pretrain Val Loss: 0.5144
+2026-12-08 11:47:15,367 - VimMAE - INFO - Epoch 12/100 (device=cuda)
+2026-12-08 11:48:09,932 - VimMAE - INFO - Pretrain Val Loss: 0.5060
+2026-12-08 11:48:10,182 - VimMAE - INFO - Epoch 13/100 (device=cuda)
+2026-12-08 11:49:08,523 - VimMAE - INFO - Pretrain Val Loss: 0.5075
+2026-12-08 11:49:08,663 - VimMAE - INFO - Epoch 14/100 (device=cuda)
+2026-12-08 11:50:07,299 - VimMAE - INFO - Pretrain Val Loss: 0.4928
+2026-12-08 11:50:07,596 - VimMAE - INFO - Epoch 15/100 (device=cuda)
+2026-12-08 11:51:05,774 - VimMAE - INFO - Pretrain Val Loss: 0.4877
+2026-12-08 11:51:06,023 - VimMAE - INFO - Epoch 16/100 (device=cuda)
+2026-12-08 11:52:03,312 - VimMAE - INFO - Pretrain Val Loss: 0.4836
+2026-12-08 11:52:03,563 - VimMAE - INFO - Epoch 17/100 (device=cuda)
+2026-12-08 11:53:00,413 - VimMAE - INFO - Pretrain Val Loss: 0.4801
+2026-12-08 11:53:00,673 - VimMAE - INFO - Epoch 18/100 (device=cuda)
+2026-12-08 11:53:57,145 - VimMAE - INFO - Pretrain Val Loss: 0.4770
+2026-12-08 11:53:57,429 - VimMAE - INFO - Epoch 19/100 (device=cuda)
+2026-12-08 11:54:53,695 - VimMAE - INFO - Pretrain Val Loss: 0.4761
+2026-12-08 11:54:53,968 - VimMAE - INFO - Epoch 20/100 (device=cuda)
+2026-12-08 11:55:49,660 - VimMAE - INFO - Pretrain Val Loss: 0.4718
+2026-12-08 11:55:50,039 - VimMAE - INFO - Epoch 21/100 (device=cuda)
+2026-12-08 11:56:45,836 - VimMAE - INFO - Pretrain Val Loss: 0.4681
+2026-12-08 11:56:46,120 - VimMAE - INFO - Epoch 22/100 (device=cuda)
+2026-12-08 11:57:41,520 - VimMAE - INFO - Pretrain Val Loss: 0.4643
+2026-12-08 11:57:41,813 - VimMAE - INFO - Epoch 23/100 (device=cuda)
+2026-12-08 11:58:36,571 - VimMAE - INFO - Pretrain Val Loss: 0.4629
+2026-12-08 11:58:36,877 - VimMAE - INFO - Epoch 24/100 (device=cuda)
+2026-12-08 11:59:31,392 - VimMAE - INFO - Pretrain Val Loss: 0.4636
+2026-12-08 11:59:31,535 - VimMAE - INFO - Epoch 25/100 (device=cuda)
+2026-12-08 12:00:26,099 - VimMAE - INFO - Pretrain Val Loss: 0.4572
+2026-12-08 12:00:26,384 - VimMAE - INFO - Epoch 26/100 (device=cuda)
+2026-12-08 12:01:20,478 - VimMAE - INFO - Pretrain Val Loss: 0.4589
+2026-12-08 12:01:20,648 - VimMAE - INFO - Epoch 27/100 (device=cuda)
+2026-12-08 12:02:14,288 - VimMAE - INFO - Pretrain Val Loss: 0.4541
+2026-12-08 12:02:14,604 - VimMAE - INFO - Epoch 28/100 (device=cuda)
+2026-12-08 12:03:08,300 - VimMAE - INFO - Pretrain Val Loss: 0.4514
+2026-12-08 12:03:08,655 - VimMAE - INFO - Epoch 29/100 (device=cuda)
+2026-12-08 12:04:02,456 - VimMAE - INFO - Pretrain Val Loss: 0.4494
+2026-12-08 12:04:02,781 - VimMAE - INFO - Epoch 30/100 (device=cuda)
+2026-12-08 12:04:56,403 - VimMAE - INFO - Pretrain Val Loss: 0.4467
+2026-12-08 12:04:56,684 - VimMAE - INFO - Epoch 31/100 (device=cuda)
+2026-12-08 12:05:50,798 - VimMAE - INFO - Pretrain Val Loss: 0.4442
+2026-12-08 12:05:51,112 - VimMAE - INFO - Epoch 32/100 (device=cuda)
+2026-12-08 12:06:47,070 - VimMAE - INFO - Pretrain Val Loss: 0.4460
+2026-12-08 12:06:47,227 - VimMAE - INFO - Epoch 33/100 (device=cuda)
+2026-12-08 12:07:46,150 - VimMAE - INFO - Pretrain Val Loss: 0.4405
+2026-12-08 12:07:46,431 - VimMAE - INFO - Epoch 34/100 (device=cuda)
+2026-12-08 12:08:45,505 - VimMAE - INFO - Pretrain Val Loss: 0.4405
+2026-12-08 12:08:45,790 - VimMAE - INFO - Epoch 35/100 (device=cuda)
+2026-12-08 12:09:43,754 - VimMAE - INFO - Pretrain Val Loss: 0.4379
+2026-12-08 12:09:44,250 - VimMAE - INFO - Epoch 36/100 (device=cuda)
+2026-12-08 12:10:41,737 - VimMAE - INFO - Pretrain Val Loss: 0.4363
+2026-12-08 12:10:41,988 - VimMAE - INFO - Epoch 37/100 (device=cuda)
+2026-12-08 12:11:38,445 - VimMAE - INFO - Pretrain Val Loss: 0.4354
+2026-12-08 12:11:38,705 - VimMAE - INFO - Epoch 38/100 (device=cuda)
+2026-12-08 12:12:34,748 - VimMAE - INFO - Pretrain Val Loss: 0.4331
+2026-12-08 12:12:35,037 - VimMAE - INFO - Epoch 39/100 (device=cuda)
+2026-12-08 12:13:30,964 - VimMAE - INFO - Pretrain Val Loss: 0.4326
+2026-12-08 12:13:31,295 - VimMAE - INFO - Epoch 40/100 (device=cuda)
+2026-12-08 12:14:26,614 - VimMAE - INFO - Pretrain Val Loss: 0.4312
+2026-12-08 12:14:26,875 - VimMAE - INFO - Epoch 41/100 (device=cuda)
+2026-12-08 12:15:22,056 - VimMAE - INFO - Pretrain Val Loss: 0.4307
+2026-12-08 12:15:22,327 - VimMAE - INFO - Epoch 42/100 (device=cuda)
+2026-12-08 12:16:17,144 - VimMAE - INFO - Pretrain Val Loss: 0.4307
+2026-12-08 12:16:17,401 - VimMAE - INFO - Epoch 43/100 (device=cuda)
+2026-12-08 12:17:11,961 - VimMAE - INFO - Pretrain Val Loss: 0.4271
+2026-12-08 12:17:12,250 - VimMAE - INFO - Epoch 44/100 (device=cuda)
+2026-12-08 12:18:06,446 - VimMAE - INFO - Pretrain Val Loss: 0.4267
+2026-12-08 12:18:06,740 - VimMAE - INFO - Epoch 45/100 (device=cuda)
+2026-12-08 12:19:00,725 - VimMAE - INFO - Pretrain Val Loss: 0.4260
+2026-12-08 12:19:01,002 - VimMAE - INFO - Epoch 46/100 (device=cuda)
+2026-12-08 12:19:54,902 - VimMAE - INFO - Pretrain Val Loss: 0.4252
+2026-12-08 12:19:55,224 - VimMAE - INFO - Epoch 47/100 (device=cuda)
+2026-12-08 12:20:48,618 - VimMAE - INFO - Pretrain Val Loss: 0.4247
+2026-12-08 12:20:48,878 - VimMAE - INFO - Epoch 48/100 (device=cuda)
+2026-12-08 12:21:42,223 - VimMAE - INFO - Pretrain Val Loss: 0.4237
+2026-12-08 12:21:42,487 - VimMAE - INFO - Epoch 49/100 (device=cuda)
+2026-12-08 12:22:35,975 - VimMAE - INFO - Pretrain Val Loss: 0.4225
+2026-12-08 12:22:36,276 - VimMAE - INFO - Epoch 50/100 (device=cuda)
+2026-12-08 12:23:29,507 - VimMAE - INFO - Pretrain Val Loss: 0.4217
+2026-12-08 12:23:29,762 - VimMAE - INFO - Epoch 51/100 (device=cuda)
+2026-12-08 12:24:25,405 - VimMAE - INFO - Pretrain Val Loss: 0.4213
+2026-12-08 12:24:25,814 - VimMAE - INFO - Epoch 52/100 (device=cuda)
+2026-12-08 12:25:24,601 - VimMAE - INFO - Pretrain Val Loss: 0.4204
+2026-12-08 12:25:25,060 - VimMAE - INFO - Epoch 53/100 (device=cuda)
+2026-12-08 12:26:23,638 - VimMAE - INFO - Pretrain Val Loss: 0.4203
+2026-12-08 12:26:24,038 - VimMAE - INFO - Epoch 54/100 (device=cuda)
+2026-12-08 12:27:21,809 - VimMAE - INFO - Pretrain Val Loss: 0.4196
+2026-12-08 12:27:22,086 - VimMAE - INFO - Epoch 55/100 (device=cuda)
+2026-12-08 12:28:19,085 - VimMAE - INFO - Pretrain Val Loss: 0.4190
+2026-12-08 12:28:19,392 - VimMAE - INFO - Epoch 56/100 (device=cuda)
+2026-12-08 12:29:16,136 - VimMAE - INFO - Pretrain Val Loss: 0.4192
+2026-12-08 12:29:16,267 - VimMAE - INFO - Epoch 57/100 (device=cuda)
+2026-12-08 12:30:12,380 - VimMAE - INFO - Pretrain Val Loss: 0.4172
+2026-12-08 12:30:12,640 - VimMAE - INFO - Epoch 58/100 (device=cuda)
+2026-12-08 12:31:08,233 - VimMAE - INFO - Pretrain Val Loss: 0.4164
+2026-12-08 12:31:08,514 - VimMAE - INFO - Epoch 59/100 (device=cuda)
+2026-12-08 12:32:03,870 - VimMAE - INFO - Pretrain Val Loss: 0.4167
+2026-12-08 12:32:04,046 - VimMAE - INFO - Epoch 60/100 (device=cuda)
+2026-12-08 12:32:59,293 - VimMAE - INFO - Pretrain Val Loss: 0.4163
+2026-12-08 12:32:59,600 - VimMAE - INFO - Epoch 61/100 (device=cuda)
+2026-12-08 12:33:54,528 - VimMAE - INFO - Pretrain Val Loss: 0.4151
+2026-12-08 12:33:54,789 - VimMAE - INFO - Epoch 62/100 (device=cuda)
+2026-12-08 12:34:49,129 - VimMAE - INFO - Pretrain Val Loss: 0.4147
+2026-12-08 12:34:49,689 - VimMAE - INFO - Epoch 63/100 (device=cuda)
+2026-12-08 12:35:43,931 - VimMAE - INFO - Pretrain Val Loss: 0.4148
+2026-12-08 12:35:44,064 - VimMAE - INFO - Epoch 64/100 (device=cuda)
+2026-12-08 12:36:37,814 - VimMAE - INFO - Pretrain Val Loss: 0.4147
+2026-12-08 12:36:37,948 - VimMAE - INFO - Epoch 65/100 (device=cuda)
+2026-12-08 12:37:31,746 - VimMAE - INFO - Pretrain Val Loss: 0.4137
+2026-12-08 12:37:32,031 - VimMAE - INFO - Epoch 66/100 (device=cuda)
+2026-12-08 12:38:25,639 - VimMAE - INFO - Pretrain Val Loss: 0.4140
+2026-12-08 12:38:25,794 - VimMAE - INFO - Epoch 67/100 (device=cuda)
+2026-12-08 12:39:19,078 - VimMAE - INFO - Pretrain Val Loss: 0.4134
+2026-12-08 12:39:19,387 - VimMAE - INFO - Epoch 68/100 (device=cuda)
+2026-12-08 12:40:12,757 - VimMAE - INFO - Pretrain Val Loss: 0.4130
+2026-12-08 12:40:13,038 - VimMAE - INFO - Epoch 69/100 (device=cuda)
+2026-12-08 12:41:06,521 - VimMAE - INFO - Pretrain Val Loss: 0.4131
+2026-12-08 12:41:06,663 - VimMAE - INFO - Epoch 70/100 (device=cuda)
+2026-12-08 12:42:01,925 - VimMAE - INFO - Pretrain Val Loss: 0.4117
+2026-12-08 12:42:02,205 - VimMAE - INFO - Epoch 71/100 (device=cuda)
+2026-12-08 12:43:01,210 - VimMAE - INFO - Pretrain Val Loss: 0.4115
+2026-12-08 12:43:01,470 - VimMAE - INFO - Epoch 72/100 (device=cuda)
+2026-12-08 12:43:59,943 - VimMAE - INFO - Pretrain Val Loss: 0.4114
+2026-12-08 12:44:00,384 - VimMAE - INFO - Epoch 73/100 (device=cuda)
+2026-12-08 12:44:58,062 - VimMAE - INFO - Pretrain Val Loss: 0.4113
+2026-12-08 12:44:58,329 - VimMAE - INFO - Epoch 74/100 (device=cuda)
+2026-12-08 12:45:55,512 - VimMAE - INFO - Pretrain Val Loss: 0.4109
+2026-12-08 12:45:55,779 - VimMAE - INFO - Epoch 75/100 (device=cuda)
+2026-12-08 12:46:52,361 - VimMAE - INFO - Pretrain Val Loss: 0.4108
+2026-12-08 12:46:52,624 - VimMAE - INFO - Epoch 76/100 (device=cuda)
+2026-12-08 12:47:49,032 - VimMAE - INFO - Pretrain Val Loss: 0.4103
+2026-12-08 12:47:49,307 - VimMAE - INFO - Epoch 77/100 (device=cuda)
+2026-12-08 12:48:45,007 - VimMAE - INFO - Pretrain Val Loss: 0.4106
+2026-12-08 12:48:45,155 - VimMAE - INFO - Epoch 78/100 (device=cuda)
+2026-12-08 12:49:40,383 - VimMAE - INFO - Pretrain Val Loss: 0.4095
+2026-12-08 12:49:42,236 - VimMAE - INFO - Epoch 79/100 (device=cuda)
+2026-12-08 12:50:37,067 - VimMAE - INFO - Pretrain Val Loss: 0.4095
+2026-12-08 12:50:37,515 - VimMAE - INFO - Epoch 80/100 (device=cuda)
+2026-12-08 12:51:32,069 - VimMAE - INFO - Pretrain Val Loss: 0.4097
+2026-12-08 12:51:32,204 - VimMAE - INFO - Epoch 81/100 (device=cuda)
+2026-12-08 12:52:26,773 - VimMAE - INFO - Pretrain Val Loss: 0.4096
+2026-12-08 12:52:26,900 - VimMAE - INFO - Epoch 82/100 (device=cuda)
+2026-12-08 12:53:20,859 - VimMAE - INFO - Pretrain Val Loss: 0.4086
+2026-12-08 12:53:21,122 - VimMAE - INFO - Epoch 83/100 (device=cuda)
+2026-12-08 12:54:15,082 - VimMAE - INFO - Pretrain Val Loss: 0.4099
+2026-12-08 12:54:15,224 - VimMAE - INFO - Epoch 84/100 (device=cuda)
+2026-12-08 12:55:08,825 - VimMAE - INFO - Pretrain Val Loss: 0.4084
+2026-12-08 12:55:09,092 - VimMAE - INFO - Epoch 85/100 (device=cuda)
+2026-12-08 12:56:02,552 - VimMAE - INFO - Pretrain Val Loss: 0.4093
+2026-12-08 12:56:02,682 - VimMAE - INFO - Epoch 86/100 (device=cuda)
+2026-12-08 12:56:56,042 - VimMAE - INFO - Pretrain Val Loss: 0.4087
+2026-12-08 12:56:56,171 - VimMAE - INFO - Epoch 87/100 (device=cuda)
+2026-12-08 12:57:49,704 - VimMAE - INFO - Pretrain Val Loss: 0.4082
+2026-12-08 12:57:49,955 - VimMAE - INFO - Epoch 88/100 (device=cuda)
+2026-12-08 12:58:43,335 - VimMAE - INFO - Pretrain Val Loss: 0.4072
+2026-12-08 12:58:43,627 - VimMAE - INFO - Epoch 89/100 (device=cuda)
+2026-12-08 12:59:36,953 - VimMAE - INFO - Pretrain Val Loss: 0.4073
+2026-12-08 12:59:37,091 - VimMAE - INFO - Epoch 90/100 (device=cuda)
+2026-12-08 13:00:33,180 - VimMAE - INFO - Pretrain Val Loss: 0.4078
+2026-12-08 13:00:33,537 - VimMAE - INFO - Epoch 91/100 (device=cuda)
+2026-12-08 13:01:32,692 - VimMAE - INFO - Pretrain Val Loss: 0.4075
+2026-12-08 13:01:32,813 - VimMAE - INFO - Epoch 92/100 (device=cuda)
+2026-12-08 13:02:31,222 - VimMAE - INFO - Pretrain Val Loss: 0.4078
+2026-12-08 13:02:31,344 - VimMAE - INFO - Epoch 93/100 (device=cuda)
+2026-12-08 13:03:29,242 - VimMAE - INFO - Pretrain Val Loss: 0.4076
+2026-12-08 13:03:29,402 - VimMAE - INFO - Epoch 94/100 (device=cuda)
+2026-12-08 13:04:27,186 - VimMAE - INFO - Pretrain Val Loss: 0.4074
+2026-12-08 13:04:27,346 - VimMAE - INFO - Epoch 95/100 (device=cuda)
+2026-12-08 13:05:24,422 - VimMAE - INFO - Pretrain Val Loss: 0.4078
+2026-12-08 13:05:24,557 - VimMAE - INFO - Epoch 96/100 (device=cuda)
+2026-12-08 13:06:21,439 - VimMAE - INFO - Pretrain Val Loss: 0.4076
+2026-12-08 13:06:21,576 - VimMAE - INFO - Epoch 97/100 (device=cuda)
+2026-12-08 13:07:17,926 - VimMAE - INFO - Pretrain Val Loss: 0.4073
+2026-12-08 13:07:18,100 - VimMAE - INFO - Epoch 98/100 (device=cuda)
+2026-12-08 13:08:14,138 - VimMAE - INFO - Pretrain Val Loss: 0.4067
+2026-12-08 13:08:14,544 - VimMAE - INFO - Epoch 99/100 (device=cuda)
+2026-12-08 13:09:09,843 - VimMAE - INFO - Pretrain Val Loss: 0.4071
+2026-12-08 13:09:09,992 - VimMAE - INFO - Epoch 100/100 (device=cuda)
+2026-12-08 13:10:04,848 - VimMAE - INFO - Pretrain Val Loss: 0.4072
