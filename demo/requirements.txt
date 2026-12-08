@@ -1,0 +1,10 @@
+streamlit
+torch
+torchvision
+pillow
+numpy
+pandas
+altair
+pyyaml
+einops
+huggingface_hub
