@@ -1,0 +1,6 @@
+# Optional CUDA-accelerated kernels for NVIDIA GPUs (Kaggle T4/P100, RunPod, Colab)
+# Install after PyTorch + CUDA toolkit:
+#   pip install -r requirements.txt
+#   pip install -r requirements-cuda.txt --no-build-isolation
+mamba-ssm>=2.2.0
+causal-conv1d>=1.4.0

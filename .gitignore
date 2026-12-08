@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (downloaded separately from Kaggle)
+datasets/EuroSAT
+datasets/EuroSATallBands
+datasets/_kaggle_cache/
+datasets/*.zip
+
+# Logs, checkpoints, and tensorboard
+*.log
+outputs/**/*.pt
+outputs/**/*.pth
+outputs/**/*.log
+outputs/**/tensorboard/
+.pytest_cache/

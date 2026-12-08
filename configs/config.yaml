@@ -1,0 +1,68 @@
+# Experiment Configuration for Vision Mamba MAE Remote Sensing
+
+# General Settings
+seed: 42
+device: "auto" # "auto" (cuda -> xpu -> mps -> cpu), "cuda", "xpu", "mps", or "cpu"
+output_dir: "outputs"
+experiment_name: "vim_mae_eurosat_v1"
+
+# Dataset Settings (EuroSAT RGB via Kaggle: apollo2506/eurosat-dataset)
+dataset:
+  name: "EuroSAT"
+  kaggle_slug: "apollo2506/eurosat-dataset"
+  path: "datasets/EuroSAT"
+  image_size: 64
+  num_classes: 10
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  batch_size: 64
+  num_workers: 4
+  mean: [0.344, 0.380, 0.408]
+  std: [0.203, 0.137, 0.116]
+
+# Vision Mamba MAE Architecture (Vim + SatMamba-style Spatial Scan)
+model:
+  patch_size: 4
+  in_chans: 3
+  embed_dim: 192
+  depth: 8
+  decoder_embed_dim: 96
+  decoder_depth: 4
+  d_state: 16
+  d_conv: 4
+  expand: 2
+  scan_mode: "cross_scan" # "bidirectional" (2-way Vim) or "cross_scan" (4-way SatMamba)
+  mask_ratio: 0.75
+  norm_pix_loss: true
+  rms_norm: true
+  drop_path: 0.1
+  pool_mode: "mean" # "mean" (global patch average) or "cls"
+
+# Pre-training Settings
+pretrain:
+  epochs: 100
+  warmup_epochs: 10
+  base_lr: 0.00015
+  min_lr: 0.00001
+  weight_decay: 0.05
+  clip_grad: 1.0
+  amp: true
+
+# Fine-tuning Settings
+finetune:
+  epochs: 50
+  warmup_epochs: 5
+  base_lr: 0.0005
+  min_lr: 0.000001
+  weight_decay: 0.05
+  layer_decay: 0.75
+  drop_path: 0.1
+  freeze_encoder: false
+  amp: true
+
+# Visualization Settings
+vis:
+  save_freq: 10
+  num_samples: 8
+  tsne_samples: 1000
